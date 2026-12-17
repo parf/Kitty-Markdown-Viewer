@@ -104,7 +104,7 @@ def _query_kitty_background() -> str | None:
             continue
         if result.returncode != 0:
             continue
-        match = re.search(r"^background\\s+(.+)$", result.stdout, re.MULTILINE)
+        match = re.search(r"^background\s+(.+)$", result.stdout, re.MULTILINE)
         if match:
             return match.group(1).strip()
     return None
